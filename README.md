@@ -7,7 +7,7 @@
 
 <p align="center">
   A passionate developer &amp; electronics engineer from Cluj-Napoca, Romania.<br>
-  I'm currently working on <a href="https://dualipinfo.site"><b>Dual IP Info</b></a>.
+  I'm currently working on <a href="https://dualipinfo.online"><b>Dual IP Info</b></a>.
 </p>
 
 <p align="center">
